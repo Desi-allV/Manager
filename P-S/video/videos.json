@@ -2824,5 +2824,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pooja-bigo-live-_10.mp4",
     "size": 59848223
+  },
+  {
+    "title": "payal-bigo-live-_3",
+    "file": "payal-bigo-live-_3.mp4",
+    "thumb": "payal-bigo-live-_3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/payal-bigo-live-_3.mp4",
+    "size": 47930124
   }
 ]
