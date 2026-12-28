@@ -2716,5 +2716,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/shanaya-chamet-live_1.mp4",
     "size": 28283823
+  },
+  {
+    "title": "new-chamet-collection-2026-324",
+    "file": "new-chamet-collection-2026-324.mp4",
+    "thumb": "new-chamet-collection-2026-324.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/new-chamet-collection-2026-324.mp4",
+    "size": 42054883
   }
 ]
