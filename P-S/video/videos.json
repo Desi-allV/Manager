@@ -2923,5 +2923,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/only-18-chamet-live.mp4",
     "size": 101767095
+  },
+  {
+    "title": "night-angel-chamet-live-2",
+    "file": "night-angel-chamet-live-2.mp4",
+    "thumb": "night-angel-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/night-angel-chamet-live-2.mp4",
+    "size": 47763744
   }
 ]
