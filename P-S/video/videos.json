@@ -2833,5 +2833,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/payal-bigo-live-_3.mp4",
     "size": 47930124
+  },
+  {
+    "title": "piu-piu-chamet-live",
+    "file": "piu-piu-chamet-live.mp4",
+    "thumb": "piu-piu-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/piu-piu-chamet-live.mp4",
+    "size": 68664843
   }
 ]
