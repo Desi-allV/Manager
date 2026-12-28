@@ -2842,5 +2842,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/piu-piu-chamet-live.mp4",
     "size": 68664843
+  },
+  {
+    "title": "nikita-chamet-live",
+    "file": "nikita-chamet-live.mp4",
+    "thumb": "nikita-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nikita-chamet-live.mp4",
+    "size": 159082461
   }
 ]
