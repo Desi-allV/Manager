@@ -2761,5 +2761,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nympsh-chamet-live.mp4",
     "size": 91029970
+  },
+  {
+    "title": "nisha-khan-chamet-live",
+    "file": "nisha-khan-chamet-live.mp4",
+    "thumb": "nisha-khan-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nisha-khan-chamet-live.mp4",
+    "size": 206837854
   }
 ]
