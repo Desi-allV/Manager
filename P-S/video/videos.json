@@ -2905,5 +2905,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/paaru-chamet-live-2.mp4",
     "size": 87486855
+  },
+  {
+    "title": "paki-chamet-live-2",
+    "file": "paki-chamet-live-2.mp4",
+    "thumb": "paki-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/paki-chamet-live-2.mp4",
+    "size": 126834051
   }
 ]
