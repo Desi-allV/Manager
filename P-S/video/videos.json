@@ -2788,5 +2788,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nidhi-bigo-live.mp4",
     "size": 28192847
+  },
+  {
+    "title": "poonam-bigo-live-_2",
+    "file": "poonam-bigo-live-_2.mp4",
+    "thumb": "poonam-bigo-live-_2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/poonam-bigo-live-_2.mp4",
+    "size": 31258840
   }
 ]
