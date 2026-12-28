@@ -2680,5 +2680,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sunita-bigo-live.mp4",
     "size": 40510402
+  },
+  {
+    "title": "kajai-rani-2",
+    "file": "kajai-rani-2.mp4",
+    "thumb": "kajai-rani-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/kajai-rani-2.mp4",
+    "size": 44707229
   }
 ]
