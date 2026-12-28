@@ -2851,5 +2851,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nikita-chamet-live.mp4",
     "size": 159082461
+  },
+  {
+    "title": "pihu-bigo-live-_3",
+    "file": "pihu-bigo-live-_3.mp4",
+    "thumb": "pihu-bigo-live-_3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pihu-bigo-live-_3.mp4",
+    "size": 23947449
   }
 ]
