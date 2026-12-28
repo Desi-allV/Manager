@@ -2698,5 +2698,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/missme.mp4",
     "size": 142453844
+  },
+  {
+    "title": "lash",
+    "file": "lash.mp4",
+    "thumb": "lash.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/lash.mp4",
+    "size": 297297028
   }
 ]
