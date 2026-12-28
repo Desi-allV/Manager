@@ -2770,5 +2770,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nisha-khan-chamet-live.mp4",
     "size": 206837854
+  },
+  {
+    "title": "ojos-lindos-chamet-live",
+    "file": "ojos-lindos-chamet-live.mp4",
+    "thumb": "ojos-lindos-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/ojos-lindos-chamet-live.mp4",
+    "size": 29971650
   }
 ]
