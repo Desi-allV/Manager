@@ -2950,5 +2950,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pihu-bigo-live-_6.mp4",
     "size": 8481470
+  },
+  {
+    "title": "pihu-bigo-live-_7",
+    "file": "pihu-bigo-live-_7.mp4",
+    "thumb": "pihu-bigo-live-_7.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pihu-bigo-live-_7.mp4",
+    "size": 43133843
   }
 ]
