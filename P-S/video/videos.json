@@ -2662,5 +2662,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/benglai-chamet-video-1.mp4",
     "size": 43553865
+  },
+  {
+    "title": "benglai-chamet-video-2",
+    "file": "benglai-chamet-video-2.mp4",
+    "thumb": "benglai-chamet-video-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/benglai-chamet-video-2.mp4",
+    "size": 41602424
   }
 ]
