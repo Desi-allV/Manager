@@ -2707,5 +2707,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/lash.mp4",
     "size": 297297028
+  },
+  {
+    "title": "shanaya-chamet-live_1",
+    "file": "shanaya-chamet-live_1.mp4",
+    "thumb": "shanaya-chamet-live_1.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/shanaya-chamet-live_1.mp4",
+    "size": 28283823
   }
 ]
