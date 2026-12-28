@@ -2896,5 +2896,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nisha-chamet-live-_6.mp4",
     "size": 121211240
+  },
+  {
+    "title": "paaru-chamet-live-2",
+    "file": "paaru-chamet-live-2.mp4",
+    "thumb": "paaru-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/paaru-chamet-live-2.mp4",
+    "size": 87486855
   }
 ]
