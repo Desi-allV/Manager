@@ -2779,5 +2779,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/ojos-lindos-chamet-live.mp4",
     "size": 29971650
+  },
+  {
+    "title": "nidhi-bigo-live",
+    "file": "nidhi-bigo-live.mp4",
+    "thumb": "nidhi-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nidhi-bigo-live.mp4",
+    "size": 28192847
   }
 ]
