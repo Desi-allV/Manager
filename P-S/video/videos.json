@@ -2671,5 +2671,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/benglai-chamet-video-2.mp4",
     "size": 41602424
+  },
+  {
+    "title": "sunita-bigo-live",
+    "file": "sunita-bigo-live.mp4",
+    "thumb": "sunita-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sunita-bigo-live.mp4",
+    "size": 40510402
   }
 ]
