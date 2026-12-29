@@ -3391,5 +3391,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nadiya-chamet-live.mp4",
     "size": 73140121
+  },
+  {
+    "title": "nasha-hoon-chamet-live",
+    "file": "nasha-hoon-chamet-live.mp4",
+    "thumb": "nasha-hoon-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nasha-hoon-chamet-live.mp4",
+    "size": 69698882
   }
 ]
