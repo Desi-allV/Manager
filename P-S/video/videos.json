@@ -2968,5 +2968,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sunita-rathor-chamet-live.mp4",
     "size": 80658069
+  },
+  {
+    "title": "sanju-chamet-live",
+    "file": "sanju-chamet-live.mp4",
+    "thumb": "sanju-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sanju-chamet-live.mp4",
+    "size": 62446355
   }
 ]
