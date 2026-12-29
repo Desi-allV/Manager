@@ -3472,5 +3472,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-1.mp4",
     "size": 58803860
+  },
+  {
+    "title": "muskan-chamet-live-8",
+    "file": "muskan-chamet-live-8.mp4",
+    "thumb": "muskan-chamet-live-8.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-8.mp4",
+    "size": 69835326
   }
 ]
