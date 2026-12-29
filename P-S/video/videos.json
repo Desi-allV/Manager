@@ -3562,5 +3562,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mumbaikar-chamet-live-3.mp4",
     "size": 102780181
+  },
+  {
+    "title": "mosami-chamet-live-2",
+    "file": "mosami-chamet-live-2.mp4",
+    "thumb": "mosami-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mosami-chamet-live-2.mp4",
+    "size": 291562098
   }
 ]
