@@ -3328,5 +3328,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-chamet-live-5-2.mp4",
     "size": 110255034
+  },
+  {
+    "title": "monika-exclusive",
+    "file": "monika-exclusive.mp4",
+    "thumb": "monika-exclusive.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monika-exclusive.mp4",
+    "size": 190321110
   }
 ]
