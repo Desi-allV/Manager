@@ -3688,5 +3688,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-chamet-live-1-2.mp4",
     "size": 16590058
+  },
+  {
+    "title": "navya-chamet-live",
+    "file": "navya-chamet-live.mp4",
+    "thumb": "navya-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/navya-chamet-live.mp4",
+    "size": 98322076
   }
 ]
