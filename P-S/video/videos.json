@@ -3904,5 +3904,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-bigo-live-3-2.mp4",
     "size": 33034367
+  },
+  {
+    "title": "muthumani-chamet-live-2",
+    "file": "muthumani-chamet-live-2.mp4",
+    "thumb": "muthumani-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muthumani-chamet-live-2.mp4",
+    "size": 233654885
   }
 ]
