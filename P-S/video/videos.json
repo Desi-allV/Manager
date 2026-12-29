@@ -3733,5 +3733,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mou-de-chamet-live.mp4",
     "size": 67184216
+  },
+  {
+    "title": "moonlight-chamet-live",
+    "file": "moonlight-chamet-live.mp4",
+    "thumb": "moonlight-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moonlight-chamet-live.mp4",
+    "size": 101080086
   }
 ]
