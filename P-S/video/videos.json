@@ -3481,5 +3481,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-8.mp4",
     "size": 69835326
+  },
+  {
+    "title": "mxrani-chamet-live",
+    "file": "mxrani-chamet-live.mp4",
+    "thumb": "mxrani-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mxrani-chamet-live.mp4",
+    "size": 195057698
   }
 ]
