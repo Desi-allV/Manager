@@ -3625,5 +3625,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-11.mp4",
     "size": 104843232
+  },
+  {
+    "title": "moonsdoll-chamet-live",
+    "file": "moonsdoll-chamet-live.mp4",
+    "thumb": "moonsdoll-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moonsdoll-chamet-live.mp4",
+    "size": 238965372
   }
 ]
