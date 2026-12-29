@@ -3895,5 +3895,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naira-bigo-live-1.mp4",
     "size": 13648894
+  },
+  {
+    "title": "neha-bigo-live-3-2",
+    "file": "neha-bigo-live-3-2.mp4",
+    "thumb": "neha-bigo-live-3-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-bigo-live-3-2.mp4",
+    "size": 33034367
   }
 ]
