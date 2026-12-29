@@ -3715,5 +3715,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live.mp4",
     "size": 16265843
+  },
+  {
+    "title": "muffin-chamet-live",
+    "file": "muffin-chamet-live.mp4",
+    "thumb": "muffin-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muffin-chamet-live.mp4",
+    "size": 22419671
   }
 ]
