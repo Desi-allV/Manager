@@ -3652,5 +3652,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-chamet-live-2-2.mp4",
     "size": 25130945
+  },
+  {
+    "title": "mumbaikar-chamet-live-2",
+    "file": "mumbaikar-chamet-live-2.mp4",
+    "thumb": "mumbaikar-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mumbaikar-chamet-live-2.mp4",
+    "size": 93824979
   }
 ]
