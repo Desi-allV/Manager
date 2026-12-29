@@ -3220,5 +3220,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/normin-chamet-live-2.mp4",
     "size": 195682809
+  },
+  {
+    "title": "pallavi-bigo-live",
+    "file": "pallavi-bigo-live.mp4",
+    "thumb": "pallavi-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pallavi-bigo-live.mp4",
+    "size": 16855284
   }
 ]
