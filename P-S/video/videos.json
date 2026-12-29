@@ -3553,5 +3553,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-3.mp4",
     "size": 26438351
+  },
+  {
+    "title": "mumbaikar-chamet-live-3",
+    "file": "mumbaikar-chamet-live-3.mp4",
+    "thumb": "mumbaikar-chamet-live-3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mumbaikar-chamet-live-3.mp4",
+    "size": 102780181
   }
 ]
