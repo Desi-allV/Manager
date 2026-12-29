@@ -3886,5 +3886,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandani-bigo-live-1.mp4",
     "size": 87177048
+  },
+  {
+    "title": "naira-bigo-live-1",
+    "file": "naira-bigo-live-1.mp4",
+    "thumb": "naira-bigo-live-1.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naira-bigo-live-1.mp4",
+    "size": 13648894
   }
 ]
