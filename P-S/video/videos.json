@@ -3310,5 +3310,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-emelia-chamet-live.mp4",
     "size": 150015832
+  },
+  {
+    "title": "nandani-bigo-live",
+    "file": "nandani-bigo-live.mp4",
+    "thumb": "nandani-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandani-bigo-live.mp4",
+    "size": 59762820
   }
 ]
