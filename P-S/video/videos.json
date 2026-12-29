@@ -3589,5 +3589,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-10.mp4",
     "size": 95141305
+  },
+  {
+    "title": "nandini-chamet-live",
+    "file": "nandini-chamet-live.mp4",
+    "thumb": "nandini-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandini-chamet-live.mp4",
+    "size": 134081065
   }
 ]
