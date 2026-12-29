@@ -3400,5 +3400,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nasha-hoon-chamet-live.mp4",
     "size": 69698882
+  },
+  {
+    "title": "muskan-bigo-live-5",
+    "file": "muskan-bigo-live-5.mp4",
+    "thumb": "muskan-bigo-live-5.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-5.mp4",
+    "size": 19556300
   }
 ]
