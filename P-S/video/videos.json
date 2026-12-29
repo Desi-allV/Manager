@@ -3832,5 +3832,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-11-2.mp4",
     "size": 52681142
+  },
+  {
+    "title": "monika-exclusive-1",
+    "file": "monika-exclusive-1.mp4",
+    "thumb": "monika-exclusive-1.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monika-exclusive-1.mp4",
+    "size": 332391599
   }
 ]
