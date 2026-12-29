@@ -3166,5 +3166,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pari-bigo-live-_7.mp4",
     "size": 37832052
+  },
+  {
+    "title": "payal-roy-bigo-live",
+    "file": "payal-roy-bigo-live.mp4",
+    "thumb": "payal-roy-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/payal-roy-bigo-live.mp4",
+    "size": 21705608
   }
 ]
