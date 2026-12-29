@@ -2959,5 +2959,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pihu-bigo-live-_7.mp4",
     "size": 43133843
+  },
+  {
+    "title": "sunita-rathor-chamet-live",
+    "file": "sunita-rathor-chamet-live.mp4",
+    "thumb": "sunita-rathor-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sunita-rathor-chamet-live.mp4",
+    "size": 80658069
   }
 ]
