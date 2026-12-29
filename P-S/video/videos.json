@@ -3823,5 +3823,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sona-chamet-live_2.mp4",
     "size": 84144260
+  },
+  {
+    "title": "muskan-bigo-live-11-2",
+    "file": "muskan-bigo-live-11-2.mp4",
+    "thumb": "muskan-bigo-live-11-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-11-2.mp4",
+    "size": 52681142
   }
 ]
