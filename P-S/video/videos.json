@@ -3067,5 +3067,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/night-queen-chamet-live-_3.mp4",
     "size": 115561121
+  },
+  {
+    "title": "pooja-sharma-bigo-live",
+    "file": "pooja-sharma-bigo-live.mp4",
+    "thumb": "pooja-sharma-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pooja-sharma-bigo-live.mp4",
+    "size": 16555383
   }
 ]
