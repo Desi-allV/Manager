@@ -3094,5 +3094,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/payal-kumari-chamet-live.mp4",
     "size": 106760473
+  },
+  {
+    "title": "night-princess-chamet-live",
+    "file": "night-princess-chamet-live.mp4",
+    "thumb": "night-princess-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/night-princess-chamet-live.mp4",
+    "size": 108644658
   }
 ]
