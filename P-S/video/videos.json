@@ -3256,5 +3256,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nehuu-exclusive.mp4",
     "size": 140365121
+  },
+  {
+    "title": "mou-chamet-live",
+    "file": "mou-chamet-live.mp4",
+    "thumb": "mou-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mou-chamet-live.mp4",
+    "size": 38798018
   }
 ]
