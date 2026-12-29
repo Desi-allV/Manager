@@ -3571,5 +3571,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mosami-chamet-live-2.mp4",
     "size": 291562098
+  },
+  {
+    "title": "neha-chamet-live-12",
+    "file": "neha-chamet-live-12.mp4",
+    "thumb": "neha-chamet-live-12.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-chamet-live-12.mp4",
+    "size": 122217063
   }
 ]
