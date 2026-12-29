@@ -3598,5 +3598,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandini-chamet-live.mp4",
     "size": 134081065
+  },
+  {
+    "title": "muskan-chamet-live-3",
+    "file": "muskan-chamet-live-3.mp4",
+    "thumb": "muskan-chamet-live-3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-3.mp4",
+    "size": 34353817
   }
 ]
