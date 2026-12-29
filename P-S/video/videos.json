@@ -3031,5 +3031,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/ocean-heart-chamet-live-_1.mp4",
     "size": 263426753
+  },
+  {
+    "title": "noor-pari-chamet-live",
+    "file": "noor-pari-chamet-live.mp4",
+    "thumb": "noor-pari-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/noor-pari-chamet-live.mp4",
+    "size": 53468637
   }
 ]
