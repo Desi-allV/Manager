@@ -3049,5 +3049,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pallavi-bigo-live-2.mp4",
     "size": 74192563
+  },
+  {
+    "title": "olivia-chamet-live-55",
+    "file": "olivia-chamet-live-55.mp4",
+    "thumb": "olivia-chamet-live-55.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/olivia-chamet-live-55.mp4",
+    "size": 372078298
   }
 ]
