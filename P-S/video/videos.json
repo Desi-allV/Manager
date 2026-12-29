@@ -3814,5 +3814,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/zahar-bigo-live.mp4",
     "size": 7333696
+  },
+  {
+    "title": "sona-chamet-live_2",
+    "file": "sona-chamet-live_2.mp4",
+    "thumb": "sona-chamet-live_2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sona-chamet-live_2.mp4",
+    "size": 84144260
   }
 ]
