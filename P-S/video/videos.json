@@ -3445,5 +3445,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-singh-bigo-live.mp4",
     "size": 40923770
+  },
+  {
+    "title": "naina-exclusive",
+    "file": "naina-exclusive.mp4",
+    "thumb": "naina-exclusive.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-exclusive.mp4",
+    "size": 123522640
   }
 ]
