@@ -3229,5 +3229,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pallavi-bigo-live.mp4",
     "size": 16855284
+  },
+  {
+    "title": "pearl-bigo-live",
+    "file": "pearl-bigo-live.mp4",
+    "thumb": "pearl-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pearl-bigo-live.mp4",
+    "size": 190731385
   }
 ]
