@@ -3130,5 +3130,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pari-bigo-live-_2.mp4",
     "size": 11130502
+  },
+  {
+    "title": "pom-moniha-chamet-live",
+    "file": "pom-moniha-chamet-live.mp4",
+    "thumb": "pom-moniha-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/pom-moniha-chamet-live.mp4",
+    "size": 39798673
   }
 ]
