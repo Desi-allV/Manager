@@ -3940,5 +3940,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moni-moni-chamet-live.mp4",
     "size": 105459919
+  },
+  {
+    "title": "muskan-bigo-live-11",
+    "file": "muskan-bigo-live-11.mp4",
+    "thumb": "muskan-bigo-live-11.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-11.mp4",
+    "size": 21974568
   }
 ]
