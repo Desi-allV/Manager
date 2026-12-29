@@ -3526,5 +3526,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-bigo-live-2-2.mp4",
     "size": 95085067
+  },
+  {
+    "title": "neharik14-chamet-live",
+    "file": "neharik14-chamet-live.mp4",
+    "thumb": "neharik14-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neharik14-chamet-live.mp4",
+    "size": 51599693
   }
 ]
