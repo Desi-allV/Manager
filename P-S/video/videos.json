@@ -3517,5 +3517,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-9.mp4",
     "size": 111796754
+  },
+  {
+    "title": "naina-bigo-live-2-2",
+    "file": "naina-bigo-live-2-2.mp4",
+    "thumb": "naina-bigo-live-2-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-bigo-live-2-2.mp4",
+    "size": 95085067
   }
 ]
