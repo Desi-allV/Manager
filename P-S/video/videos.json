@@ -3535,5 +3535,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neharik14-chamet-live.mp4",
     "size": 51599693
+  },
+  {
+    "title": "nandini-bigo-live-1",
+    "file": "nandini-bigo-live-1.mp4",
+    "thumb": "nandini-bigo-live-1.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandini-bigo-live-1.mp4",
+    "size": 17561989
   }
 ]
