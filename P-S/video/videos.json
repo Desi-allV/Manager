@@ -3985,5 +3985,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moniya-moni-chamet-live.mp4",
     "size": 117954349
+  },
+  {
+    "title": "ms-pearl-chamet-live",
+    "file": "ms-pearl-chamet-live.mp4",
+    "thumb": "ms-pearl-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/ms-pearl-chamet-live.mp4",
+    "size": 84746640
   }
 ]
