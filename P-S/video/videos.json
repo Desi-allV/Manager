@@ -3301,5 +3301,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naira-chamet-live-3.mp4",
     "size": 230996872
+  },
+  {
+    "title": "naina-emelia-chamet-live",
+    "file": "naina-emelia-chamet-live.mp4",
+    "thumb": "naina-emelia-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-emelia-chamet-live.mp4",
+    "size": 150015832
   }
 ]
