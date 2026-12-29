@@ -3418,5 +3418,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandita-chamet-live.mp4",
     "size": 112257432
+  },
+  {
+    "title": "naira-chamet-live-2",
+    "file": "naira-chamet-live-2.mp4",
+    "thumb": "naira-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naira-chamet-live-2.mp4",
+    "size": 181506869
   }
 ]
