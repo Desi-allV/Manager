@@ -3274,5 +3274,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moni-chamet-live-3.mp4",
     "size": 186007240
+  },
+  {
+    "title": "nayra-varma-chamet-live",
+    "file": "nayra-varma-chamet-live.mp4",
+    "thumb": "nayra-varma-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nayra-varma-chamet-live.mp4",
+    "size": 59279705
   }
 ]
