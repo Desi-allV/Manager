@@ -3922,5 +3922,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/montaha-chamet-live.mp4",
     "size": 147497379
+  },
+  {
+    "title": "nadiya-chamet-live-2",
+    "file": "nadiya-chamet-live-2.mp4",
+    "thumb": "nadiya-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nadiya-chamet-live-2.mp4",
+    "size": 137290195
   }
 ]
