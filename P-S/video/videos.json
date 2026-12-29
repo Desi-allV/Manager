@@ -2977,5 +2977,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sanju-chamet-live.mp4",
     "size": 62446355
+  },
+  {
+    "title": "sundori",
+    "file": "sundori.mp4",
+    "thumb": "sundori.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/sundori.mp4",
+    "size": 51339518
   }
 ]
