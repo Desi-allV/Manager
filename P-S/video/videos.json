@@ -3355,5 +3355,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-10.mp4",
     "size": 71747148
+  },
+  {
+    "title": "monika-chamet-live-3",
+    "file": "monika-chamet-live-3.mp4",
+    "thumb": "monika-chamet-live-3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monika-chamet-live-3.mp4",
+    "size": 208051038
   }
 ]
