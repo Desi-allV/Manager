@@ -3580,5 +3580,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-chamet-live-12.mp4",
     "size": 122217063
+  },
+  {
+    "title": "muskan-bigo-live-10",
+    "file": "muskan-bigo-live-10.mp4",
+    "thumb": "muskan-bigo-live-10.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-bigo-live-10.mp4",
+    "size": 95141305
   }
 ]
