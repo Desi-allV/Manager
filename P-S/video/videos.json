@@ -3265,5 +3265,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mou-chamet-live.mp4",
     "size": 38798018
+  },
+  {
+    "title": "moni-chamet-live-3",
+    "file": "moni-chamet-live-3.mp4",
+    "thumb": "moni-chamet-live-3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moni-chamet-live-3.mp4",
+    "size": 186007240
   }
 ]
