@@ -3634,5 +3634,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/moonsdoll-chamet-live.mp4",
     "size": 238965372
+  },
+  {
+    "title": "nancy-chamet-live",
+    "file": "nancy-chamet-live.mp4",
+    "thumb": "nancy-chamet-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nancy-chamet-live.mp4",
+    "size": 129252107
   }
 ]
