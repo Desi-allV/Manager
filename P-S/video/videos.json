@@ -3364,5 +3364,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monika-chamet-live-3.mp4",
     "size": 208051038
+  },
+  {
+    "title": "neelima-bigo-live",
+    "file": "neelima-bigo-live.mp4",
+    "thumb": "neelima-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neelima-bigo-live.mp4",
+    "size": 13314722
   }
 ]
