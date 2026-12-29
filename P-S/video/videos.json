@@ -3490,5 +3490,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/mxrani-chamet-live.mp4",
     "size": 195057698
+  },
+  {
+    "title": "nancy-chamet-live-2",
+    "file": "nancy-chamet-live-2.mp4",
+    "thumb": "nancy-chamet-live-2.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nancy-chamet-live-2.mp4",
+    "size": 107870404
   }
 ]
