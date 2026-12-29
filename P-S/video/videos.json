@@ -3877,5 +3877,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/neha-bigo-live-4.mp4",
     "size": 33125671
+  },
+  {
+    "title": "nandani-bigo-live-1",
+    "file": "nandani-bigo-live-1.mp4",
+    "thumb": "nandani-bigo-live-1.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nandani-bigo-live-1.mp4",
+    "size": 87177048
   }
 ]
