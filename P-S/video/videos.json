@@ -3508,5 +3508,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monalisha-chamet-live-1.mp4",
     "size": 88259134
+  },
+  {
+    "title": "muskan-chamet-live-9",
+    "file": "muskan-chamet-live-9.mp4",
+    "thumb": "muskan-chamet-live-9.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/muskan-chamet-live-9.mp4",
+    "size": 111796754
   }
 ]
