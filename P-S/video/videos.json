@@ -3436,5 +3436,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monalisha-chamet-live.mp4",
     "size": 32337710
+  },
+  {
+    "title": "naina-singh-bigo-live",
+    "file": "naina-singh-bigo-live.mp4",
+    "thumb": "naina-singh-bigo-live.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naina-singh-bigo-live.mp4",
+    "size": 40923770
   }
 ]
