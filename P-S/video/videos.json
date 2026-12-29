@@ -3247,5 +3247,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monika-chamet-live-8.mp4",
     "size": 114128167
+  },
+  {
+    "title": "nehuu-exclusive",
+    "file": "nehuu-exclusive.mp4",
+    "thumb": "nehuu-exclusive.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/nehuu-exclusive.mp4",
+    "size": 140365121
   }
 ]
