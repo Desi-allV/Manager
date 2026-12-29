@@ -3292,5 +3292,14 @@
     "folder": "P-S/video/Chamet",
     "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/monalisha-chamet-live-2.mp4",
     "size": 71860046
+  },
+  {
+    "title": "naira-chamet-live-3",
+    "file": "naira-chamet-live-3.mp4",
+    "thumb": "naira-chamet-live-3.thumbnail.jpg",
+    "category": "Chamet",
+    "folder": "P-S/video/Chamet",
+    "release_url": "https://github.com/Desi-allV/Manager/releases/download/chamet-videos/naira-chamet-live-3.mp4",
+    "size": 230996872
   }
 ]
